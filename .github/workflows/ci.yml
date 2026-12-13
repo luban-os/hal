@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: [main, eco/split]
+    branches: [main]
   pull_request:
   workflow_dispatch:
   # hal is built against base's branch (eco/split) as its manifests name it.
